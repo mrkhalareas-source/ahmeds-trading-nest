@@ -3,8 +3,8 @@ import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { WhatsAppFallbackNote } from "@/components/WhatsAppFallbackNote";
 
-const WHATSAPP_DIRECT = "https://wa.me/923259180383";
-const WHATSAPP_NUMBER = "+92 325 9180383";
+const WHATSAPP_DIRECT = "https://wa.me/923121934823";
+const WHATSAPP_NUMBER = "+92 312 1934823";
 
 const TIERS = [
   {
