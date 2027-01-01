@@ -15,7 +15,7 @@ const TELEGRAM_MAIN = "https://t.me/tradewithahmedofficial";
 const WHATSAPP_CHANNEL = "https://whatsapp.com/channel/0029VbAzGiwATRSpsC9ZL90F";
 const WHATSAPP_DIRECT = "https://wa.me/923121934823";
 const WHATSAPP_NUMBER = "+92 312 1934823";
-const VANTAGE_REFERRAL = "https://vigco.co/la-com-inv/Ahmed123";
+const VANTAGE_REFERRAL = "https://vigco.co/la-com-inv/Ahmed1";
 
 const NAV = [
   { label: "Home", href: "#home" },
@@ -30,9 +30,9 @@ const NAV = [
 const BROKERS = [
   {
     name: "VANTAGE",
-    features: ["Partner Code:", "Ahmed123\u00a0", "\n"],
+    features: ["Partner Code:", "Ahmed1\u00a0", "\n"],
     cta: "Trade on Vantage",
-    href: "https://vigco.co/la-com-inv/Ahmed123",
+    href: "https://vigco.co/la-com-inv/Ahmed1",
   },
   {
     name: "EXNESS",
@@ -865,7 +865,7 @@ function Index() {
                       key={f}
                       className={`list-none ${
                         f.trim() === "Partner Code:" ||
-                        ["Ahmed123", "kl0jmybzqk", "73751", "3M9QW", "787567422"].includes(f.trim())
+                        ["Ahmed1", "kl0jmybzqk", "73751", "3M9QW", "787567422"].includes(f.trim())
                           ? "font-bold text-foreground"
                           : ""
                       }`}
