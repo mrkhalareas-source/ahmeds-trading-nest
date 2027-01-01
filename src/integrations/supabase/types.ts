@@ -25,6 +25,7 @@ export type Database = {
           updated_at: string
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -63,6 +64,7 @@ export type Database = {
           role: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -94,6 +96,7 @@ export type Database = {
           last_message_at: string
           visitor_token: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -120,6 +123,7 @@ export type Database = {
           payment_method: string
           transaction_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: string
           contact: string
@@ -156,6 +160,7 @@ export type Database = {
           text: string
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
